@@ -43,9 +43,9 @@ module master_ahb (
     output logic read_valid,     // Indicates valid read_data
 
 
-    //================================================
+
     // AHB-LITE INPUT SIGNALS
-    //================================================
+    
 
     input logic HREADY,
     // 1 = Current data phase can complete
