@@ -336,29 +336,7 @@ Wait until LSR[0] = 1.
 | C3    | 1    | 1       | 0      | 12'h000 | 32'h000000BA | Read RX FIFO    |
 | C4    | 0    | 0       | X      | X       | —            | Idle            |
 
-## 16. Verification Checklist
-
-| Test Case | Test Name              | Expected Result                       |
-|-----------|------------------------|---------------------------------------|
-| TC_01     | Reset Test             | Registers return to reset values      |
-| TC_02     | Register Write Test    | Writable registers update correctly   |
-| TC_03     | Register Read Test     | Correct PRDATA returned               |
-| TC_04     | TX Test                | PWDATA matches decoded tx_o data      |
-| TC_05     | RX Test                | Injected rx_i data matches PRDATA     |
-| TC_06     | DLAB Test              | DLL and DLM selected correctly        |
-| TC_07     | TX FIFO Test           | Transmission maintains data order     |
-| TC_08     | RX FIFO Test           | Reception maintains data order        |
-| TC_09     | FIFO Clear Test        | FIFO contents cleared                 |
-| TC_10     | Parity Test            | Parity error detected                 |
-| TC_11     | Interrupt Test         | event_o asserted as expected          |
-| TC_12     | Full Duplex Test       | Simultaneous TX and RX operation      |
-| TC_13     | Address Aliasing Test  | Upper address bits ignored            |
-| TC_14     | Invalid Register Test  | Reads return zero, writes ignored     |
-| TC_15     | Data Width Test        | 5, 6, 7 and 8-bit operation           |
-| TC_16     | Stop Bit Test          | Correct TX stop bit duration          |
-| TC_17     | Baud Divisor Test      | Correct serial bit duration           |
-
-## 17. Important Implementation Notes
+## 16. Important Implementation Notes
 
 - PADDR is 12 bits wide.
 - Only PADDR[2:0] is decoded internally.
