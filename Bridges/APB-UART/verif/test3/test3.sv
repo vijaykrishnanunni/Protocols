@@ -71,6 +71,8 @@ module apb_uart_tb;
 
         @(negedge CLK);
         RSTN = 1;
+        
+        @(negedge CLK);
 
         // c3
         apb_write(12'h000, {27'b0, D1});
