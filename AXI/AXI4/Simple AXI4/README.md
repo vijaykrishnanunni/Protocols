@@ -1,3 +1,6 @@
+
+master reads from one loc and writes to another.
+
 Basic Features                 present
 
 Basic burst transfer     
@@ -15,4 +18,3 @@ Write strobes
 High throughput pipeline 
 
 
-master reads from one loc and writes to another.
